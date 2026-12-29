@@ -11,6 +11,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Update="DotNet.ReproducibleBuilds" Version="2.0.5" />
     <None Remove="assets\loc\de.json" />
     <None Remove="assets\loc\en.json" />
     <None Remove="assets\loc\es.json" />
