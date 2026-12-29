@@ -26,3 +26,5 @@ You can help with translation here: https://crowdin.com/project/fftriadbuddy. Pr
 
 
 Contact: MgAl2O4@protonmail.com
+
+[Fork changelog](CHANGELOG.md)
